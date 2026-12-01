@@ -1,1 +1,1 @@
-FROM zensical/zensical:0.1.3
+FROM zensical/zensical:0.1.4
